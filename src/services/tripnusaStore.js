@@ -7,7 +7,11 @@ import {
   SEED_BOOKINGS,
 } from '../data/seedData'
 
-const PB_URL = import.meta.env.VITE_POCKETBASE_URL || 'http://127.0.0.1:8090'
+const rawPbUrl =
+  import.meta.env.VITE_POCKETBASE_URL ||
+  (import.meta.env.PROD ? '/' : 'http://127.0.0.1:8090')
+const PB_URL =
+  rawPbUrl === '/' && typeof window !== 'undefined' ? window.location.origin : rawPbUrl
 export const WHATSAPP_ADMIN = import.meta.env.VITE_WHATSAPP_ADMIN || '6281234567890'
 
 export const pb = new PocketBase(PB_URL)
