@@ -1,4 +1,7 @@
-tripnusa.id {
+# Konfigurasi Caddy untuk kenangantrip.my.id (VPS IP bersama awan.co.id + Cloudflare)
+# Gunakan :80 jika berada di belakang reverse proxy domain awan.co.id / Cloudflare Flexible SSL.
+# Ganti :80 dengan kenangantrip.my.id, www.kenangantrip.my.id jika memakai IP Dedicated langsung.
+:80 {
     encode gzip
 
     # Reverse proxy API and Admin UI to PocketBase

@@ -1,12 +1,13 @@
 [
   {
+    "id": "pbc_trips000001",
     "name": "trips",
     "type": "base",
     "listRule": "",
     "viewRule": "",
-    "createRule": "@request.auth.id != \"\"",
-    "updateRule": "@request.auth.id != \"\"",
-    "deleteRule": "@request.auth.id != \"\"",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null,
     "fields": [
       { "name": "name", "type": "text", "required": true },
       { "name": "destination", "type": "text", "required": true },
@@ -16,55 +17,68 @@
       { "name": "image", "type": "file", "required": false, "maxSelect": 1, "mimeTypes": ["image/jpeg", "image/png", "image/webp"] },
       { "name": "image_url", "type": "text", "required": false },
       { "name": "meeting_point", "type": "text", "required": false },
-      { "name": "tag", "type": "text", "required": false }
+      { "name": "tag", "type": "text", "required": false },
+      { "name": "created", "type": "autodate", "onCreate": true, "onUpdate": false },
+      { "name": "updated", "type": "autodate", "onCreate": true, "onUpdate": true }
     ]
   },
   {
+    "id": "pbc_galleries01",
     "name": "galleries",
     "type": "base",
     "listRule": "",
     "viewRule": "",
-    "createRule": "@request.auth.id != \"\"",
-    "updateRule": "@request.auth.id != \"\"",
-    "deleteRule": "@request.auth.id != \"\"",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null,
     "fields": [
       { "name": "image", "type": "file", "required": false, "maxSelect": 1, "mimeTypes": ["image/jpeg", "image/png", "image/webp"] },
       { "name": "image_url", "type": "text", "required": false },
-      { "name": "caption", "type": "text", "required": true }
+      { "name": "caption", "type": "text", "required": true },
+      { "name": "created", "type": "autodate", "onCreate": true, "onUpdate": false },
+      { "name": "updated", "type": "autodate", "onCreate": true, "onUpdate": true }
     ]
   },
   {
+    "id": "pbc_testi000001",
     "name": "testimonials",
     "type": "base",
     "listRule": "",
     "viewRule": "",
-    "createRule": "@request.auth.id != \"\"",
-    "updateRule": "@request.auth.id != \"\"",
-    "deleteRule": "@request.auth.id != \"\"",
+    "createRule": null,
+    "updateRule": null,
+    "deleteRule": null,
     "fields": [
       { "name": "name", "type": "text", "required": true },
       { "name": "quote", "type": "text", "required": true },
-      { "name": "trip", "type": "text", "required": true }
+      { "name": "trip", "type": "text", "required": true },
+      { "name": "role", "type": "text", "required": false },
+      { "name": "avatar", "type": "text", "required": false },
+      { "name": "created", "type": "autodate", "onCreate": true, "onUpdate": false },
+      { "name": "updated", "type": "autodate", "onCreate": true, "onUpdate": true }
     ]
   },
   {
+    "id": "pbc_bookings001",
     "name": "bookings",
     "type": "base",
-    "listRule": "@request.auth.id != \"\"",
-    "viewRule": "@request.auth.id != \"\"",
+    "listRule": null,
+    "viewRule": null,
     "createRule": "",
-    "updateRule": "@request.auth.id != \"\"",
-    "deleteRule": "@request.auth.id != \"\"",
+    "updateRule": null,
+    "deleteRule": null,
     "fields": [
       { "name": "name", "type": "text", "required": true },
       { "name": "phone", "type": "text", "required": true },
       { "name": "email", "type": "email", "required": false },
       { "name": "notes", "type": "text", "required": false },
-      { "name": "trip", "type": "relation", "required": false, "collectionId": "trips", "maxSelect": 1 },
+      { "name": "trip", "type": "relation", "required": false, "collectionId": "pbc_trips000001", "maxSelect": 1 },
       { "name": "trip_name", "type": "text", "required": true },
       { "name": "travel_date", "type": "text", "required": false },
       { "name": "participants", "type": "number", "required": false },
-      { "name": "status", "type": "select", "required": true, "values": ["Baru", "Dikonfirmasi", "Selesai", "Dibatalkan"], "maxSelect": 1 }
+      { "name": "status", "type": "select", "required": true, "values": ["Baru", "Dikonfirmasi", "Selesai", "Dibatalkan"], "maxSelect": 1 },
+      { "name": "created", "type": "autodate", "onCreate": true, "onUpdate": false },
+      { "name": "updated", "type": "autodate", "onCreate": true, "onUpdate": true }
     ]
   }
 ]
