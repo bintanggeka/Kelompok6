@@ -1,0 +1,19 @@
+tripnusa.id {
+    encode gzip
+
+    # Reverse proxy API and Admin UI to PocketBase
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8090
+    }
+
+    handle /_/* {
+        reverse_proxy 127.0.0.1:8090
+    }
+
+    # Serve Vue.js SPA static files
+    handle {
+        root * /var/www/tripnusa/dist
+        try_files {path} /index.html
+        file_server
+    }
+}

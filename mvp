@@ -1,0 +1,315 @@
+# MINIMUM VIABLE PRODUCT (MVP)
+## WEBSITE TRIPNUSA – OPEN TRIP & TRAVEL
+
+### 1. Deskripsi Produk
+
+TripNusa merupakan website layanan informasi dan pemesanan perjalanan wisata (open trip) yang menyediakan berbagai pilihan destinasi wisata di Indonesia. Website ini dirancang untuk memudahkan calon wisatawan dalam mencari informasi paket perjalanan, melihat harga, mengetahui durasi perjalanan, melihat dokumentasi perjalanan, serta melakukan pemesanan dengan mudah.
+
+TripNusa mengusung konsep website pariwisata yang modern, informatif, responsif, dan mudah digunakan. Website ini menghubungkan calon pelanggan dengan pengelola perjalanan melalui sistem pemesanan berbasis formulir dan WhatsApp.
+
+### 2. Latar Belakang Masalah
+
+Dalam mencari paket perjalanan wisata, calon wisatawan sering mengalami beberapa kendala, seperti:
+
+1. Kesulitan memperoleh informasi paket wisata dalam satu tempat.
+2. Informasi harga dan durasi perjalanan yang tersebar.
+3. Kesulitan membandingkan destinasi wisata.
+4. Proses pemesanan yang masih dilakukan secara manual.
+5. Kurangnya dokumentasi perjalanan dan testimoni pelanggan sebagai bahan pertimbangan.
+
+Berdasarkan permasalahan tersebut, TripNusa dibuat sebagai platform informasi dan pemesanan perjalanan wisata yang dapat diakses secara online.
+
+### 3. Tujuan Pembuatan Produk
+
+Tujuan pengembangan website TripNusa adalah:
+
+1. Menyediakan informasi paket wisata secara lengkap.
+2. Mempermudah pelanggan menemukan destinasi wisata.
+3. Menampilkan harga dan durasi paket perjalanan.
+4. Mempermudah proses pemesanan melalui WhatsApp.
+5. Menyediakan galeri dokumentasi perjalanan.
+6. Menampilkan testimoni pelanggan.
+7. Memudahkan admin dalam mengelola paket wisata dan data pemesanan.
+
+### 4. Target Pengguna
+
+Website TripNusa memiliki dua jenis pengguna utama:
+
+**A. Pengunjung / Calon Pelanggan**
+
+Pengunjung merupakan masyarakat yang ingin mencari informasi dan melakukan pemesanan perjalanan wisata. Pengunjung dapat melihat paket wisata, membaca deskripsi, melihat galeri, dan mengirimkan formulir pemesanan.
+
+**B. Administrator**
+
+Administrator merupakan pengelola website yang bertanggung jawab mengelola informasi dan aktivitas pemesanan. Admin dapat masuk ke dashboard untuk menambah dan menghapus paket wisata, mengelola galeri dan testimoni, serta melihat dan memperbarui status pemesanan.
+
+### 5. Fitur Utama MVP
+
+**A. Beranda (Homepage)**
+
+Halaman utama yang menjadi tampilan pertama ketika pengguna mengakses website TripNusa.
+
+Informasi yang ditampilkan:
+- Logo dan identitas TripNusa.
+- Navigasi website.
+- Banner utama dengan slogan "Jelajahi Indonesia Bersama TripNusa!".
+- Deskripsi singkat layanan.
+- Tombol untuk melihat paket wisata.
+- Form pencarian perjalanan.
+- Rekomendasi paket open trip.
+
+**B. Pencarian Paket Wisata**
+
+Fitur pencarian membantu pengunjung menemukan paket wisata berdasarkan informasi yang tersedia.
+
+Komponen pencarian:
+- Pilihan destinasi.
+- Pilihan tanggal.
+- Jumlah peserta.
+- Tombol cari trip.
+- Pencarian berdasarkan nama paket atau destinasi.
+
+Catatan: pada versi MVP, pencarian nama dan destinasi sudah tersedia. Pilihan tanggal dan jumlah peserta sudah ditampilkan pada antarmuka, tetapi belum menjadi sistem pemeriksaan jadwal dan ketersediaan kursi secara real-time.
+
+**C. Daftar Paket Open Trip**
+
+Menampilkan paket wisata yang ditawarkan TripNusa dalam bentuk kartu informasi.
+
+Setiap paket dapat menampilkan:
+- Nama paket wisata.
+- Lokasi atau destinasi.
+- Durasi perjalanan.
+- Harga per peserta.
+- Gambar destinasi.
+- Label paket unggulan jika tersedia.
+
+Contoh paket:
+- Bromo Sunrise Trip.
+- Explore Raja Ampat.
+- Danau Toba Adventure.
+- Curug Cimahi Trip.
+
+**D. Detail Paket Wisata**
+
+Pengunjung dapat membuka informasi lebih lanjut mengenai paket yang dipilih.
+
+Informasi yang tersedia:
+- Nama paket.
+- Foto destinasi.
+- Lokasi perjalanan.
+- Durasi perjalanan.
+- Deskripsi paket.
+- Titik kumpul.
+- Harga per peserta.
+- Tombol booking trip.
+
+**E. Formulir Pemesanan (Booking)**
+
+Fitur ini digunakan oleh pelanggan untuk mengajukan pemesanan perjalanan wisata.
+
+Data yang diminta:
+- Nama lengkap.
+- Nomor WhatsApp.
+- Email (opsional).
+- Catatan atau permintaan khusus.
+
+Setelah formulir dikirim, sistem akan mencoba menyimpan data ke PocketBase jika backend tersedia. Selanjutnya pengguna diarahkan ke WhatsApp untuk melanjutkan konfirmasi pemesanan dengan admin.
+
+**F. Galeri Perjalanan**
+
+Menampilkan kumpulan foto dokumentasi perjalanan wisata TripNusa. Fitur ini bertujuan memberikan gambaran pengalaman perjalanan kepada calon pelanggan.
+
+**G. Testimoni Pelanggan**
+
+Menampilkan pengalaman dan ulasan pelanggan yang pernah mengikuti perjalanan bersama TripNusa. Testimoni dapat membantu meningkatkan kepercayaan calon pelanggan.
+
+**H. Tentang TripNusa**
+
+Berisi penjelasan singkat mengenai identitas dan keunggulan layanan TripNusa, seperti:
+- Pelayanan yang baik.
+- Keamanan dan kepercayaan.
+- Pemandu perjalanan berpengalaman.
+- Harga yang bersahabat.
+
+**I. Dashboard Admin**
+
+Dashboard admin digunakan untuk mengelola konten website.
+
+Fitur dashboard:
+- Login administrator.
+- Menambah paket wisata.
+- Menghapus paket wisata.
+- Menambahkan foto galeri.
+- Menghapus foto galeri.
+- Menambahkan testimoni.
+- Menghapus testimoni.
+- Melihat data booking.
+- Mengubah status booking menjadi Baru, Dikonfirmasi, Selesai, atau Dibatalkan.
+
+### 6. Alur Penggunaan Website
+
+Alur penggunaan website TripNusa dimulai ketika pengunjung membuka halaman website.
+
+1. Pengunjung membuka website TripNusa.
+2. Sistem menampilkan halaman beranda.
+3. Pengunjung melihat banner dan informasi layanan.
+4. Pengunjung memilih atau mencari paket wisata.
+5. Sistem menampilkan daftar paket yang sesuai dengan pencarian.
+6. Pengunjung memilih salah satu paket.
+7. Sistem menampilkan detail paket wisata.
+8. Pengunjung menekan tombol Booking Trip.
+9. Sistem menampilkan formulir pemesanan.
+10. Pengunjung mengisi nama, nomor WhatsApp, email, dan catatan.
+11. Sistem memvalidasi data wajib.
+12. Jika PocketBase tersedia, sistem menyimpan data pemesanan.
+13. Sistem membuka WhatsApp untuk melanjutkan komunikasi dengan admin.
+14. Admin menerima dan mengelola permintaan pemesanan.
+15. Admin memperbarui status pemesanan melalui dashboard.
+
+### 7. Teknologi yang Digunakan
+
+Pengembangan website TripNusa menggunakan lima teknologi utama.
+
+**A. Vue.js – Frontend**
+
+Vue.js digunakan untuk membangun tampilan antarmuka website. Teknologi ini mengatur komponen halaman, navigasi, formulir pemesanan, pencarian paket, dan interaksi pengguna.
+
+**B. PocketBase – Backend dan Database**
+
+PocketBase digunakan sebagai backend untuk menyimpan dan mengelola data website.
+
+Data yang dikelola meliputi:
+- Data paket wisata.
+- Data galeri.
+- Data testimoni.
+- Data pemesanan.
+- Autentikasi administrator.
+
+**C. Caddy – Web Server dan Reverse Proxy**
+
+Caddy digunakan untuk melayani file website dan meneruskan permintaan menuju backend PocketBase. Caddy juga menyediakan pengelolaan HTTPS secara otomatis.
+
+**D. Cloudflare – DNS dan Proteksi Domain**
+
+Cloudflare digunakan untuk mengelola DNS domain, menjadi perantara akses ke website, dan memberikan perlindungan tambahan terhadap server.
+
+**E. Ubuntu VPS – Server**
+
+Ubuntu VPS digunakan sebagai tempat menjalankan website TripNusa dan backend PocketBase agar website dapat diakses melalui internet.
+
+### 8. Struktur Database PocketBase
+
+Website TripNusa menggunakan beberapa collection utama.
+
+**A. Collection trips**
+
+Digunakan untuk menyimpan informasi paket perjalanan.
+
+Field:
+- name: nama paket.
+- destination: destinasi wisata.
+- duration: durasi perjalanan.
+- price: harga paket.
+- description: deskripsi paket.
+- image: gambar paket.
+- meeting_point: titik kumpul.
+- tag: label paket.
+
+**B. Collection galleries**
+
+Digunakan untuk menyimpan dokumentasi foto perjalanan.
+
+Field:
+- image: foto galeri.
+- caption: keterangan foto.
+
+**C. Collection testimonials**
+
+Digunakan untuk menyimpan ulasan pelanggan.
+
+Field:
+- name: nama pelanggan.
+- quote: isi testimoni.
+- trip: nama paket perjalanan.
+
+**D. Collection bookings**
+
+Digunakan untuk menyimpan data pemesanan pelanggan.
+
+Field:
+- name: nama pelanggan.
+- phone: nomor WhatsApp.
+- email: email pelanggan.
+- notes: catatan pemesanan.
+- trip: relasi ke paket wisata.
+- trip_name: nama paket.
+- travel_date: tanggal perjalanan.
+- participants: jumlah peserta.
+- status: status pemesanan.
+
+### 9. Alur Kerja Sistem
+
+Sistem website TripNusa memiliki tiga bagian utama:
+
+**Frontend:**
+Pengunjung mengakses website melalui browser. Vue.js menampilkan informasi paket, galeri, testimoni, dan formulir booking.
+
+**Backend:**
+Vue.js berkomunikasi dengan PocketBase untuk mengambil dan menyimpan data yang diperlukan. PocketBase mengelola data paket, galeri, testimoni, booking, serta autentikasi admin.
+
+**Infrastruktur Server:**
+Website dijalankan pada Ubuntu VPS. Caddy menangani akses website dan meneruskan permintaan backend, sedangkan Cloudflare mengelola DNS dan proteksi domain.
+
+### 10. Desain Antarmuka Website
+
+Desain website menggunakan konsep modern travel website dengan dominasi warna biru, putih, dan kuning.
+
+Penjelasan bagian desain:
+
+1. Header: berisi logo, navigasi, dan tombol booking.
+2. Hero section: menampilkan slogan utama dan gambar perjalanan.
+3. Search section: menyediakan pencarian paket wisata.
+4. Paket favorit: menampilkan pilihan paket open trip.
+5. About section: menjelaskan keunggulan TripNusa.
+6. Galeri: menampilkan foto dokumentasi perjalanan.
+7. Testimoni: menampilkan ulasan pelanggan.
+8. Footer: berisi navigasi, informasi kontak, dan langganan informasi.
+
+Desain dibuat responsif agar dapat digunakan melalui komputer maupun perangkat mobile.
+
+### 11. Batasan Produk MVP
+
+MVP TripNusa berfokus pada fitur utama yang diperlukan untuk memperkenalkan layanan dan menjalankan proses pemesanan dasar.
+
+Batasan versi MVP:
+- Belum memiliki pembayaran online.
+- Belum memiliki sistem pengecekan kuota kursi secara real-time.
+- Belum memiliki kalender keberangkatan otomatis.
+- Belum memiliki invoice otomatis.
+- Belum memiliki notifikasi email otomatis.
+- Dashboard admin belum memiliki fitur edit paket.
+- Belum memiliki pembagian hak akses admin berdasarkan peran.
+- Konfirmasi pemesanan masih dilakukan melalui WhatsApp.
+
+### 12. Rencana Pengembangan Selanjutnya
+
+Setelah MVP selesai, website TripNusa dapat dikembangkan dengan fitur tambahan:
+
+1. Integrasi payment gateway.
+2. Sistem ketersediaan kuota peserta.
+3. Kalender jadwal keberangkatan.
+4. Invoice dan bukti pembayaran otomatis.
+5. Notifikasi pemesanan melalui email.
+6. Dashboard laporan transaksi.
+7. Fitur edit paket wisata.
+8. Sistem akun pelanggan.
+9. Rating dan ulasan pelanggan.
+10. Pengelolaan promo dan diskon.
+
+### 13. Kesimpulan
+
+TripNusa merupakan produk Minimum Viable Product (MVP) berupa website informasi dan pemesanan perjalanan wisata yang dirancang untuk membantu calon wisatawan memperoleh informasi paket open trip secara mudah dan praktis.
+
+Dengan memanfaatkan Vue.js, PocketBase, Caddy, Cloudflare, dan Ubuntu VPS, website ini memiliki fondasi untuk menyediakan layanan informasi wisata, pengelolaan data, serta proses pemesanan secara online.
+
+Pengembangan MVP ini menjadi langkah awal untuk membangun platform travel yang lebih lengkap, aman, dan dapat dikembangkan sesuai kebutuhan bisnis TripNusa.
